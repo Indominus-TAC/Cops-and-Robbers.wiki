@@ -1,7 +1,3 @@
-# Installation Guide
-
-This guide will walk you through installing the Cops & Robbers game mode on your FiveM server.
-
 ## Prerequisites
 
 - FiveM Server (latest version)
