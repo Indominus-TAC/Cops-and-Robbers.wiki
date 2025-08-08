@@ -9,35 +9,35 @@ Cops & Robbers brings an exciting cops-versus-criminals experience to FiveM serv
 ## 📚 Documentation
 
 ### Getting Started
-- [Installation Guide](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Installation-Guide)
-- [Server Configuration](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Server-Configuration)
+- [Installation Guide](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Installation-Guide)
+- [Server Configuration](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Server-Configuration)
 
 ### Features
-- [Core Features](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Core-Features)
-- [Law Enforcement Systems](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Law-Enforcement-Systems)
-- [Criminal Activities](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Criminal-Activities)
-- [Economy System](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Core-Features#-economy-system)
+- [Core Features](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Core-Features)
+- [Law Enforcement Systems](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Law-Enforcement-Systems)
+- [Criminal Activities](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Criminal-Activities)
+- [Economy System](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Core-Features#-economy-system)
 
 ### Development
-- [API Reference](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/API-Reference)
-- [Contributing Guidelines](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/blob/main/CONTRIBUTING.md)
-- [Changelog](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Changelog)
+- [API Reference](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/API-Reference)
+- [Contributing Guidelines](https://github.com/Indominus-TAC/Cops-and-Robbers/blob/main/CONTRIBUTING.md)
+- [Changelog](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Changelog)
 
 ### Server Administration
-- [Admin Commands](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Admin-Commands)
-- [Permission System](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Server-Configuration#permission-system)
-- [Database Schema](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Server-Configuration#mysql-setup)
+- [Admin Commands](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Admin-Commands)
+- [Permission System](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Server-Configuration#permission-system)
+- [Database Schema](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Server-Configuration#mysql-setup)
 
 ## 🚀 Latest Updates
 
-Check out our [Changelog](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/wikis/Home/Changelog) for the latest features and improvements!
+Check out our [Changelog](https://github.com/Indominus-TAC/Cops-and-Robbers/wiki/Changelog) for the latest features and improvements!
 
 ## 💬 Community
 
-- Report issues on our [GitLab Issues](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/issues)
+- Report issues on our [GitHub Issues](https://github.com/Indominus-TAC/Cops-and-Robbers/issues)
 - Join our community discussions
 - Contribute to the project
 
 ## 📝 License
 
-This project is open-source. See the [LICENSE](https://gitlab.axiomrp.dev/the-axiom-collective/cops-and-robbers/-/blob/main/LICENSE) file for details.
+This project is open-source. See the [LICENSE](https://github.com/Indominus-TAC/Cops-and-Robbers/blob/main/LICENSE) file for details.
